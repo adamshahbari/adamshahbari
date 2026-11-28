@@ -11,28 +11,41 @@ preference for tests that run against real dependencies rather than stand-ins.
 
 ---
 
-### Products
+### Selected Products & Design Work
 
-Released by BARDOS IT SOLUTIONS LTD. The source code for these is private.
+**<img src="assets/unix-icon.png" width="28" align="top" alt="UniX app icon"> UniX** — a student app for housing, flatmates, a student marketplace, group projects and tasks, and chat. Live on the App Store and Google Play since February 2025.
+[Website](https://getunix.app) · [App Store](https://apps.apple.com/gb/app/unix-university-x/id6740775299) · [Google Play](https://play.google.com/store/apps/details?id=com.unix.com)
 
-**UniX** — a student app for housing, flatmates, a student marketplace, group
-projects and tasks, and chat. Live since February 2025.
-[Website](https://getunix.app) ·
-[App Store](https://apps.apple.com/gb/app/unix-university-x/id6740775299) ·
-[Google Play](https://play.google.com/store/apps/details?id=com.unix.com)
+<p>
+<img src="assets/unix-home.jpg" width="170" alt="UniX home screen with projects and tasks">
+<img src="assets/unix-housing.jpg" width="170" alt="UniX housing search scoped to the student's university">
+</p>
 
-**UniX Partner** — the letting-agency side of UniX: listings, viewing requests,
-appointments and messaging with students, on the same backend as the student
-app. [Website](https://getunix.app/partner) ·
-[App Store](https://apps.apple.com/gb/app/unix-partner/id6802002215) ·
-[Google Play](https://play.google.com/store/apps/details?id=com.bardos.unix.partner)
+**<img src="assets/unix-partner-icon.png" width="28" align="top" alt="UniX Partner app icon"> UniX Partner** — the letting-agency side of UniX: listings, viewing requests, appointments and messaging with students, on the same backend as the student app. Live on the App Store and Google Play.
+[Website](https://getunix.app/partner) · [App Store](https://apps.apple.com/gb/app/unix-partner/id6802002215) · [Google Play](https://play.google.com/store/apps/details?id=com.bardos.unix.partner)
 
-**State888** — a daily-balance and activity app that measures the day as work,
-sleep and life, with GPS activity recording and a training community, in six
-languages including right-to-left Arabic.
-[Website](https://state888.app) ·
-[App Store](https://apps.apple.com/gb/app/state888/id6793036893) ·
-[Google Play](https://play.google.com/store/apps/details?id=com.state888.com)
+<p>
+<img src="assets/partner-dashboard.jpg" width="170" alt="UniX Partner agency dashboard">
+<img src="assets/partner-requests.jpg" width="170" alt="UniX Partner viewing requests">
+</p>
+
+**<img src="assets/state888-icon.png" width="28" align="top" alt="State888 app icon"> State888** — a daily-balance and activity app that measures the day as work, sleep and life, with GPS activity recording and a training community, in six languages including right-to-left Arabic. Live on the App Store and Google Play.
+[Website](https://state888.app) · [App Store](https://apps.apple.com/gb/app/state888/id6793036893) · [Google Play](https://play.google.com/store/apps/details?id=com.state888.com)
+
+<p>
+<img src="assets/state888-today.jpg" width="170" alt="State888 today's 8·8·8 balance">
+<img src="assets/state888-story.jpg" width="170" alt="State888 activity story editor">
+</p>
+
+**Loqma — delivery platform UX/UI design.** Interface design for a food-delivery platform: customer ordering, restaurant order handling and courier delivery, in Arabic and English. The platform has not launched; the screens use demo data.
+
+<p>
+<img src="assets/loqma-customer.jpg" width="170" alt="Loqma customer home screen design">
+<img src="assets/loqma-tracking.jpg" width="170" alt="Loqma order tracking screen design">
+<img src="assets/loqma-restaurant.jpg" width="170" alt="Loqma restaurant order detail screen design">
+</p>
+
+<sub>Screens show demo content. The source code of these applications is proprietary to BARDOS IT SOLUTIONS LTD and is not publicly distributed.</sub>
 
 ---
 
